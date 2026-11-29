@@ -1,0 +1,18 @@
+LTspice 26.0.1 for Windows
+Circuit: E:\Fakultet 2\Master studije\Elektronska kola\Sema za 5V\Draft1.net
+Start Time: Sat Nov 28 12:52:47 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.118 seconds.
+
+Files loaded:
+E:\Fakultet 2\Master studije\Elektronska kola\Sema za 5V\Draft1.net
+C:\Users\Asus\AppData\Local\LTspice\lib\sub\LTC.lib
+
